@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Innovative Factor Corporation | Real Estate, Airbnbs & Laundromat in Altamonte Springs, FL</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Innovative Factor Corporation offers commercial and residential rentals, Airbnb management, and laundromat services in Altamonte Springs and the Greater Orlando area. Call 407-754-8172 or 1-800-709-3349.">
+  <meta name="keywords" content="Innovative Factor Corporation, real estate, commercial rentals, residential rentals, Airbnb, laundromat, Altamonte Springs, Orlando, Florida">
+  <meta name="robots" content="index,follow">
+  <meta name="author" content="Innovative Factor Corporation">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://innovativefactor.com">
+
+  <!-- Open Graph for better sharing -->
+  <meta property="og:title" content="Innovative Factor Corporation | Real Estate & Laundromat Services">
+  <meta property="og:description" content="Commercial and residential rentals, Airbnb management, and laundromat services in Altamonte Springs, FL.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://innovativefactor.com">
+
+  <style>
+    :root {
+      --primary: #1f4f7c;
+      --primary-light: #2f6fa7;
+      --accent: #f29c1f;
+      --bg: #f5f7fa;
+      --text: #222;
+      --muted: #666;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background-color: #ffffff;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      color: #fff;
+      padding: 1rem 1.25rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .logo span {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 400;
+      opacity: 0.9;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+      font-size: 0.9rem;
+    }
+
+    nav a {
+      padding: 0.4rem 0.6rem;
+      border-radius: 999px;
+      transition: background 0.2s ease, transform 0.1s ease;
+      white-space: nowrap;
+    }
+
+    nav a:hover {
+      background: rgba(255, 255, 255, 0.15);
+      transform: translateY(-1px);
+    }
+
+    .contact-top {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      justify-content: flex-end;
+      font-size: 0.8rem;
+      text-align: right;
+    }
+
+    .contact-top a {
+      opacity: 0.95;
+    }
+
+    .contact-top strong {
+      font-weight: 600;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 2.2fr) minmax(0, 1.5fr);
+      gap: 2rem;
+      padding: 2rem 1.5rem;
+      margin-top: 1.5rem;
+      border-radius: 1.5rem;
+      background: var(--bg);
+    }
+
+    .hero h1 {
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      margin-bottom: 0.75rem;
+    }
+
+    .hero p.lead {
+      font-size: 0.98rem;
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-highlight {
+      font-weight: 600;
+      color: #fff;
+      background: var(--accent);
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+
+    .btn-primary,
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.65rem 1.1rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease, transform 0.1s ease, box-shadow 0.1s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 8px 18px rgba(12, 34, 64, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-light);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 22px rgba(12, 34, 64, 0.35);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border-color: rgba(255, 255, 255, 0.4);
+      color: #fff;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.1);
+      transform: translateY(-1px);
+    }
+
+    .hero-meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .hero-card {
+      background: #fff;
+      border-radius: 1.25rem;
+      padding: 1.25rem 1.25rem 1.5rem;
+      box-shadow: 0 12px 35px rgba(15, 23, 42, 0.12);
+      font-size: 0.85rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .hero-card-title {
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+      font-size: 0.95rem;
+    }
+
+    .hero-card-row {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .hero-card-label {
+      font-weight: 600;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--muted);
+    }
+
+    .hero-card-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+      align-items: baseline;
+      font-size: 0.86rem;
+    }
+
+    .hero-card-item strong {
+      font-weight: 600;
+    }
+
+    .hero-card-item span {
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    section {
+      margin-top: 3rem;
+    }
+
+    section h2 {
+      font-size: 1.3rem;
+      margin-bottom: 0.75rem;
+    }
+
+    section p {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .card {
+      border-radius: 1rem;
+      border: 1px solid #e5e7eb;
+      padding: 1.1rem 1.1rem 1.15rem;
+      background: #fff;
+    }
+
+    .card h3 {
+      font-size: 1rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      background: #eef2ff;
+      font-size: 0.75rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .card ul {
+      list-style: disc;
+      padding-left: 1.15rem;
+      margin-top: 0.4rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Leasing section */
+    .leasing-banner {
+      margin-top: 1.5rem;
+      padding: 1.5rem 1.5rem;
+      border-radius: 1.25rem;
+      background: linear-gradient(135deg, #fff7eb, #fffbf4);
+      border: 1px solid #fed7aa;
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1.2fr);
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .leasing-banner h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .leasing-points {
+      margin-top: 0.6rem;
+      display: grid;
+      gap: 0.3rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .leasing-cta {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      align-items: flex-start;
+    }
+
+    .leasing-cta small {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    /* Contact & location */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 1.75rem;
+      margin-top: 1.25rem;
+    }
+
+    form {
+      display: grid;
+      gap: 0.75rem;
+      font-size: 0.9rem;
+    }
+
+    label {
+      font-weight: 500;
+      font-size: 0.86rem;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 0.6rem 0.7rem;
+      border-radius: 0.65rem;
+      border: 1px solid #d1d5db;
+      font: inherit;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    input:focus,
+    textarea:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 1px rgba(31, 79, 124, 0.18);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 90px;
+    }
+
+    .note-small {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .location-card {
+      border-radius: 1rem;
+      border: 1px solid #e5e7eb;
+      padding: 1rem 1.1rem;
+      font-size: 0.9rem;
+      background: #f9fafb;
+      display: grid;
+      gap: 0.6rem;
+    }
+
+    .location-card p {
+      margin: 0;
+    }
+
+    .location-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .location-main {
+      font-weight: 600;
+    }
+
+    .location-contact-row {
+      display: grid;
+      gap: 0.3rem;
+    }
+
+    footer {
+      border-top: 1px solid #e5e7eb;
+      padding: 1.25rem 1.25rem 1.75rem;
+      margin-top: 2.5rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      background: #f9fafb;
+    }
+
+    .footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .footer-inner a {
+      font-weight: 500;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .grid-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .contact-layout {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .leasing-banner {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 680px) {
+      .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav ul {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+      }
+      .grid-3 {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+  </style>
+
+  <!-- Local Business / Real Estate Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "Innovative Factor Corporation",
+    "description": "Real estate company specializing in commercial and residential rentals, Airbnb management, and laundromat services in Altamonte Springs, Florida.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "447 Orange Dr Suite 1000",
+      "addressLocality": "Altamonte Springs",
+      "addressRegion": "FL",
+      "postalCode": "32701",
+      "addressCountry": "US"
+    },
+    "telephone": "+1-407-754-8172",
+    "faxNumber": "+1-866-393-1653",
+    "email": "ifactor@innovativefactor.com",
+    "url": "https://innovativefactor.com",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Altamonte Springs and Greater Orlando Area"
+    }
+  }
+  </script>
+</head>
+<body>
+
+<header>
+  <div class="nav-container">
+    <div class="logo">
+      Innovative Factor Corporation
+      <span>Real Estate • Airbnbs • Laundromat</span>
+    </div>
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#leasing">Now Leasing</a></li>
+        <li><a href="#laundromat">Laundromat</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="contact-top">
+      <div>
+        <strong>Call:</strong>
+        <a href="tel:14077548172">407-754-8172</a> ·
+        <a href="tel:18007093349">1-800-709-3349</a>
+      </div>
+      <div>
+        <strong>Email:</strong>
+        <a href="mailto:ifactor@innovativefactor.com">ifactor@innovativefactor.com</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO / INTRO -->
+  <section class="hero" id="top">
+    <div>
+      <div class="hero-highlight">Altamonte Springs • Greater Orlando</div>
+      <h1>Commercial &amp; Residential Rentals, Airbnbs &amp; Laundromat Services</h1>
+      <p class="lead">
+        Innovative Factor Corporation provides dependable real estate solutions for investors, families, and short-term guests — plus convenient laundromat services to keep daily life running smoothly.
+      </p>
+
+      <div class="hero-cta">
+        <a class="btn-primary" href="tel:14077548172">📞 Call 407-754-8172</a>
+        <a class="btn-primary" href="#leasing">📅 Schedule a Tour</a>
+      </div>
+
+      <p class="hero-meta">
+        Licensed real estate company in Altamonte Springs, Florida. Commercial and residential rental options, Airbnb hosting, and laundromat operations under one local team.
+      </p>
+    </div>
+
+    <aside class="hero-card" aria-label="Quick contact details">
+      <div>
+        <div class="hero-card-title">Contact &amp; Location</div>
+        <div class="hero-card-row">
+          <div class="hero-card-label">Office</div>
+          <div class="location-main">
+            447 Orange Dr Suite 1000<br>
+            Altamonte Springs, Florida 32701
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card-row">
+        <div class="hero-card-label">Phone &amp; Fax</div>
+        <div class="hero-card-item">
+          <strong>Local:</strong>
+          <span><a href="tel:14077548172">407-754-8172</a></span>
+        </div>
+        <div class="hero-card-item">
+          <strong>Toll-Free:</strong>
+          <span><a href="tel:18007093349">1-800-709-3349</a></span>
+        </div>
+        <div class="hero-card-item">
+          <strong>Fax:</strong>
+          <span>1-866-393-1653</span>
+        </div>
+      </div>
+
+      <div class="hero-card-row">
+        <div class="hero-card-label">Email</div>
+        <div class="hero-card-item">
+          <strong>General:</strong>
+          <span><a href="mailto:ifactor@innovativefactor.com">ifactor@innovativefactor.com</a></span>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Innovative Factor Corporation</h2>
+    <p>
+      Innovative Factor Corporation is a locally focused real estate company based in Altamonte Springs, Florida.
+      We help property owners, businesses, and residents find flexible rental options — from long-term residential
+      homes and apartments to commercial spaces and professionally managed Airbnb stays. Our team also operates
+      laundromat facilities designed for convenience, cleanliness, and reliability.
+    </p>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <h2>Real Estate &amp; Airbnb Services</h2>
+    <p>
+      Whether you&rsquo;re looking for a place to live, a space to do business, or a trusted partner to manage
+      your short-term rentals, we provide tailored solutions across Central Florida.
+    </p>
+
+    <div class="grid-3" aria-label="Service categories">
+      <article class="card">
+        <div class="tag">Residential Rentals</div>
+        <h3>Single-Family &amp; Multi-Family Homes</h3>
+        <p>
+          Comfortable homes and apartments in desirable neighborhoods around Altamonte Springs and the Greater Orlando area.
+        </p>
+        <ul>
+          <li>Long-term and mid-term rental options</li>
+          <li>Screened tenants &amp; professional management</li>
+          <li>Well-maintained, move-in ready properties</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="tag">Commercial Rentals</div>
+        <h3>Retail, Office &amp; Mixed-Use Space</h3>
+        <p>
+          Flexible commercial locations suitable for growing businesses, professional services, and local retailers.
+        </p>
+        <ul>
+          <li>Visible, accessible commercial corridors</li>
+          <li>Configurable layouts for your business</li>
+          <li>Local support and responsive management</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="tag">Airbnb &amp; Short-Term</div>
+        <h3>Furnished Stays &amp; Hosting Support</h3>
+        <p>
+          Professionally prepared short-term rentals for guests and full-service management for owners.
+        </p>
+        <ul>
+          <li>Guest communication &amp; booking management</li>
+          <li>Cleaning coordination and property checks</li>
+          <li>Optimized pricing and occupancy</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- NOW LEASING / SCHEDULE A TOUR -->
+  <section id="leasing">
+    <h2>Now Leasing &amp; Scheduling Tours</h2>
+    <p>
+      We are actively leasing select residential and commercial properties in Altamonte Springs and the Greater Orlando area.
+      Tell us what you&rsquo;re looking for, and we&rsquo;ll help you match with the right space and schedule a tour.
+    </p>
+
+    <div class="leasing-banner" aria-label="Now leasing and tour scheduling">
+      <div>
+        <h3>Currently Accepting New Residents &amp; Businesses</h3>
+        <div class="leasing-points">
+          <span>• Residential rentals: homes, townhomes, and apartments.</span>
+          <span>• Commercial rentals: office, retail, and mixed-use space.</span>
+          <span>• Short-term &amp; Airbnb-friendly options in select locations.</span>
+        </div>
+      </div>
+
+      <div class="leasing-cta">
+        <a class="btn-primary" href="tel:14077548172">📞 Call Now: 407-754-8172</a>
+        <a class="btn-primary" href="mailto:ifactor@innovativefactor.com?subject=Leasing%20Inquiry%20/%20Tour%20Request">
+          ✉️ Email to Schedule a Tour
+        </a>
+        <small>
+          Please mention whether you are interested in residential, commercial, or Airbnb / short-term rentals,
+          and your ideal move-in date.
+        </small>
+      </div>
+    </div>
+  </section>
+
+  <!-- LAUNDROMAT -->
+  <section id="laundromat">
+    <h2>Laundromat Services</h2>
+    <p>
+      In addition to our real estate services, Innovative Factor Corporation operates laundromat facilities that
+      prioritize clean equipment, safe environments, and convenient hours for local residents and guests.
+    </p>
+
+    <div class="grid-3">
+      <article class="card">
+        <div class="tag">Self-Service</div>
+        <h3>Modern Washers &amp; Dryers</h3>
+        <p>Efficient machines designed to get you in and out quickly, with clear instructions and easy payment options.</p>
+      </article>
+
+      <article class="card">
+        <div class="tag">Guests &amp; Tenants</div>
+        <h3>On-Site Convenience</h3>
+        <p>Many of our rental properties and Airbnb units include access to laundry facilities for added comfort.</p>
+      </article>
+
+      <article class="card">
+        <div class="tag">Support</div>
+        <h3>Local, Responsive Management</h3>
+        <p>Our team keeps facilities maintained and addresses issues promptly so you can rely on a consistent experience.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>
+      Tell us what you&rsquo;re looking for — a home, a commercial space, Airbnb support, or laundromat details —
+      and our team will follow up with you as soon as possible.
+    </p>
+
+    <div class="contact-layout">
+      <div>
+        <form action="mailto:ifactor@innovativefactor.com" method="post" enctype="text/plain">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="Name" type="text" required>
+          </div>
+
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="Email" type="email" required>
+          </div>
+
+          <div>
+            <label for="phone">Phone</label>
+            <input id="phone" name="Phone" type="tel">
+          </div>
+
+          <div>
+            <label for="interest">What are you interested in?</label>
+            <input id="interest" name="Interest" type="text" placeholder="Residential / Commercial / Airbnb / Laundromat">
+          </div>
+
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="Message" required></textarea>
+          </div>
+
+          <div>
+            <button class="btn-primary" type="submit">Send Message</button>
+          </div>
+          <p class="note-small">
+            By submitting this form, you agree to be contacted by Innovative Factor Corporation using the details provided.
+          </p>
+        </form>
+      </div>
+
+      <aside class="location-card" aria-label="Office address and direct contact">
+        <div>
+          <div class="location-label">Office Address</div>
+          <p>
+            447 Orange Dr Suite 1000<br>
+            Altamonte Springs, Florida 32701
+          </p>
+        </div>
+
+        <div class="location-contact-row">
+          <div>
+            <div class="location-label">Phone</div>
+            <p>
+              Local: <a href="tel:14077548172">407-754-8172</a><br>
+              Toll-Free: <a href="tel:18007093349">1-800-709-3349</a><br>
+              Fax: 1-866-393-1653
+            </p>
+          </div>
+
+          <div>
+            <div class="location-label">Email</div>
+            <p><a href="mailto:ifactor@innovativefactor.com">ifactor@innovativefactor.com</a></p>
+          </div>
+        </div>
+
+        <div>
+          <div class="location-label">Service Area</div>
+          <p>Altamonte Springs and the Greater Orlando, Florida area.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>© <span id="year"></span> Innovative Factor Corporation. All rights reserved.</div>
+    <div><a href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
